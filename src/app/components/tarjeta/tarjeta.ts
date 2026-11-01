@@ -49,6 +49,15 @@ export class Tarjeta {
       return 'Disponible';
     }
 
+    afegitAlCarret = false;
+
+  get teEstoc(): boolean {
+    return this.producte.estoc > 0;
+  }
+
+  afegir(): void {
+    this.afegitAlCarret = true;
+  }
 
 
 }
